@@ -33,7 +33,7 @@ dependencies = []
 [project.optional-dependencies]
 preprocess = [
     "beautifulsoup4>=4.12",
-    "lxml>=5.3",
+    "lxml>=6.2.1",
 ]
 
 [project.urls]
@@ -82,7 +82,7 @@ maintain = [
     "yore>=0.3.3",
 ]
 ci = [
-    "duty>=1.6",
+    "duty>=1.10.1",
     "griffe>=2.0",
     "pytest>=8.2",
     "pytest-cov>=5.0",
