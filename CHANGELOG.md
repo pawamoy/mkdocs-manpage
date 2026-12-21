@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [2.0.3](https://github.com/pawamoy/mkdocs-manpage/releases/tag/2.0.3) - 2026-12-21
+
+<small>[Compare with 2.0.2](https://github.com/pawamoy/mkdocs-manpage/compare/2.0.2...2.0.3)</small>
+
+### Build
+
+- Require Python 3.11.5+ to allow more recent version of soupsieve ([c51f3e8](https://github.com/pawamoy/mkdocs-manpage/commit/c51f3e8c52946ff9e9cc34bc74f2e2bd7417085c) by Timothée Mazzucotelli).
+
 ## [2.0.2](https://github.com/pawamoy/mkdocs-manpage/releases/tag/2.0.2) - 2026-10-06
 
 <small>[Compare with 2.0.1](https://github.com/pawamoy/mkdocs-manpage/compare/2.0.1...2.0.2)</small>
