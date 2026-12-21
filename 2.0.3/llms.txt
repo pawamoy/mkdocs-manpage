@@ -1,0 +1,11 @@
+# MkDocs Manpage
+
+> MkDocs plugin to generate a manpage from the documentation site.
+
+## Usage
+
+- [Overview](<https://pawamoy.github.io/mkdocs-manpage/2.0.3/index.md>)
+
+## API
+
+- [API reference](<https://pawamoy.github.io/mkdocs-manpage/2.0.3/reference/api/index.md>)
